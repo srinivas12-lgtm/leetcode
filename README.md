@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0832-flipping-an-image](https://github.com/srinivas12-lgtm/leetcode/tree/master/0832-flipping-an-image) |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/srinivas12-lgtm/leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/srinivas12-lgtm/leetcode/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1480-running-sum-of-1d-array](https://github.com/srinivas12-lgtm/leetcode/tree/master/1480-running-sum-of-1d-array) |
 | [1512-number-of-good-pairs](https://github.com/srinivas12-lgtm/leetcode/tree/master/1512-number-of-good-pairs) |
@@ -37,6 +38,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/srinivas12-lgtm/leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1512-number-of-good-pairs](https://github.com/srinivas12-lgtm/leetcode/tree/master/1512-number-of-good-pairs) |
 ## Math
 |  |
@@ -46,4 +48,12 @@
 |  |
 | ------- |
 | [1512-number-of-good-pairs](https://github.com/srinivas12-lgtm/leetcode/tree/master/1512-number-of-good-pairs) |
+## Sorting
+|  |
+| ------- |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/srinivas12-lgtm/leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+## Counting Sort
+|  |
+| ------- |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/srinivas12-lgtm/leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 <!---LeetCode Topics End-->
