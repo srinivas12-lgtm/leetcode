@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0832-flipping-an-image](https://github.com/srinivas12-lgtm/leetcode/tree/master/0832-flipping-an-image) |
+| [1920-build-array-from-permutation](https://github.com/srinivas12-lgtm/leetcode/tree/master/1920-build-array-from-permutation) |
 ## Two Pointers
 |  |
 | ------- |
@@ -21,4 +22,5 @@
 |  |
 | ------- |
 | [0832-flipping-an-image](https://github.com/srinivas12-lgtm/leetcode/tree/master/0832-flipping-an-image) |
+| [1920-build-array-from-permutation](https://github.com/srinivas12-lgtm/leetcode/tree/master/1920-build-array-from-permutation) |
 <!---LeetCode Topics End-->
