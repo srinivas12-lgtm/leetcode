@@ -6,6 +6,7 @@
 | ------- |
 | [0832-flipping-an-image](https://github.com/srinivas12-lgtm/leetcode/tree/master/0832-flipping-an-image) |
 | [1480-running-sum-of-1d-array](https://github.com/srinivas12-lgtm/leetcode/tree/master/1480-running-sum-of-1d-array) |
+| [1672-richest-customer-wealth](https://github.com/srinivas12-lgtm/leetcode/tree/master/1672-richest-customer-wealth) |
 | [1920-build-array-from-permutation](https://github.com/srinivas12-lgtm/leetcode/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/srinivas12-lgtm/leetcode/tree/master/1929-concatenation-of-array) |
 ## Two Pointers
@@ -20,6 +21,7 @@
 |  |
 | ------- |
 | [0832-flipping-an-image](https://github.com/srinivas12-lgtm/leetcode/tree/master/0832-flipping-an-image) |
+| [1672-richest-customer-wealth](https://github.com/srinivas12-lgtm/leetcode/tree/master/1672-richest-customer-wealth) |
 ## Simulation
 |  |
 | ------- |
