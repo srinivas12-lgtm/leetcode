@@ -71,21 +71,25 @@
 | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/srinivas12-lgtm/leetcode/tree/master/0102-binary-tree-level-order-traversal) |
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/srinivas12-lgtm/leetcode/tree/master/0107-binary-tree-level-order-traversal-ii) |
+| [0515-find-largest-value-in-each-tree-row](https://github.com/srinivas12-lgtm/leetcode/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/srinivas12-lgtm/leetcode/tree/master/0637-average-of-levels-in-binary-tree) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/srinivas12-lgtm/leetcode/tree/master/0102-binary-tree-level-order-traversal) |
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/srinivas12-lgtm/leetcode/tree/master/0107-binary-tree-level-order-traversal-ii) |
+| [0515-find-largest-value-in-each-tree-row](https://github.com/srinivas12-lgtm/leetcode/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/srinivas12-lgtm/leetcode/tree/master/0637-average-of-levels-in-binary-tree) |
 ## Binary Tree
 |  |
 | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/srinivas12-lgtm/leetcode/tree/master/0102-binary-tree-level-order-traversal) |
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/srinivas12-lgtm/leetcode/tree/master/0107-binary-tree-level-order-traversal-ii) |
+| [0515-find-largest-value-in-each-tree-row](https://github.com/srinivas12-lgtm/leetcode/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/srinivas12-lgtm/leetcode/tree/master/0637-average-of-levels-in-binary-tree) |
 ## Depth-First Search
 |  |
 | ------- |
+| [0515-find-largest-value-in-each-tree-row](https://github.com/srinivas12-lgtm/leetcode/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/srinivas12-lgtm/leetcode/tree/master/0637-average-of-levels-in-binary-tree) |
 <!---LeetCode Topics End-->
