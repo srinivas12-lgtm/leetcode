@@ -8,6 +8,7 @@
 | [0217-contains-duplicate](https://github.com/srinivas12-lgtm/leetcode/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/srinivas12-lgtm/leetcode/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/srinivas12-lgtm/leetcode/tree/master/0485-max-consecutive-ones) |
+| [0704-binary-search](https://github.com/srinivas12-lgtm/leetcode/tree/master/0704-binary-search) |
 | [0832-flipping-an-image](https://github.com/srinivas12-lgtm/leetcode/tree/master/0832-flipping-an-image) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/srinivas12-lgtm/leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/srinivas12-lgtm/leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
@@ -112,4 +113,8 @@
 | [0199-binary-tree-right-side-view](https://github.com/srinivas12-lgtm/leetcode/tree/master/0199-binary-tree-right-side-view) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/srinivas12-lgtm/leetcode/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/srinivas12-lgtm/leetcode/tree/master/0637-average-of-levels-in-binary-tree) |
+## Binary Search
+|  |
+| ------- |
+| [0704-binary-search](https://github.com/srinivas12-lgtm/leetcode/tree/master/0704-binary-search) |
 <!---LeetCode Topics End-->
