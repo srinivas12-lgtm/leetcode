@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/srinivas12-lgtm/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0136-single-number](https://github.com/srinivas12-lgtm/leetcode/tree/master/0136-single-number) |
 | [0217-contains-duplicate](https://github.com/srinivas12-lgtm/leetcode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/srinivas12-lgtm/leetcode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/srinivas12-lgtm/leetcode/tree/master/0283-move-zeroes) |
@@ -30,6 +31,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0136-single-number](https://github.com/srinivas12-lgtm/leetcode/tree/master/0136-single-number) |
 | [0268-missing-number](https://github.com/srinivas12-lgtm/leetcode/tree/master/0268-missing-number) |
 | [0832-flipping-an-image](https://github.com/srinivas12-lgtm/leetcode/tree/master/0832-flipping-an-image) |
 ## Matrix
