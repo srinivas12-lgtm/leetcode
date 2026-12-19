@@ -1,6 +1,5 @@
 class Solution {
     public int singleNumber(int[] nums) {
-        Set<Integer> s=new HashSet<>();
         for(int i=0;i<nums.length;i++){
             boolean flag=true;
             for(int j=0;j<nums.length;j++){
