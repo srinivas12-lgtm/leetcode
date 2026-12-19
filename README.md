@@ -6,6 +6,7 @@
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/srinivas12-lgtm/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0217-contains-duplicate](https://github.com/srinivas12-lgtm/leetcode/tree/master/0217-contains-duplicate) |
+| [0268-missing-number](https://github.com/srinivas12-lgtm/leetcode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/srinivas12-lgtm/leetcode/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/srinivas12-lgtm/leetcode/tree/master/0485-max-consecutive-ones) |
 | [0704-binary-search](https://github.com/srinivas12-lgtm/leetcode/tree/master/0704-binary-search) |
@@ -29,6 +30,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/srinivas12-lgtm/leetcode/tree/master/0268-missing-number) |
 | [0832-flipping-an-image](https://github.com/srinivas12-lgtm/leetcode/tree/master/0832-flipping-an-image) |
 ## Matrix
 |  |
@@ -50,11 +52,13 @@
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/srinivas12-lgtm/leetcode/tree/master/0217-contains-duplicate) |
+| [0268-missing-number](https://github.com/srinivas12-lgtm/leetcode/tree/master/0268-missing-number) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/srinivas12-lgtm/leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1512-number-of-good-pairs](https://github.com/srinivas12-lgtm/leetcode/tree/master/1512-number-of-good-pairs) |
 ## Math
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/srinivas12-lgtm/leetcode/tree/master/0268-missing-number) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/srinivas12-lgtm/leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1512-number-of-good-pairs](https://github.com/srinivas12-lgtm/leetcode/tree/master/1512-number-of-good-pairs) |
 ## Counting
@@ -66,6 +70,7 @@
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/srinivas12-lgtm/leetcode/tree/master/0217-contains-duplicate) |
+| [0268-missing-number](https://github.com/srinivas12-lgtm/leetcode/tree/master/0268-missing-number) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/srinivas12-lgtm/leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Counting Sort
 |  |
@@ -120,6 +125,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/srinivas12-lgtm/leetcode/tree/master/0268-missing-number) |
 | [0704-binary-search](https://github.com/srinivas12-lgtm/leetcode/tree/master/0704-binary-search) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/srinivas12-lgtm/leetcode/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/srinivas12-lgtm/leetcode/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
