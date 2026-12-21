@@ -130,6 +130,7 @@
 | ------- |
 | [0069-sqrtx](https://github.com/srinivas12-lgtm/leetcode/tree/master/0069-sqrtx) |
 | [0268-missing-number](https://github.com/srinivas12-lgtm/leetcode/tree/master/0268-missing-number) |
+| [0374-guess-number-higher-or-lower](https://github.com/srinivas12-lgtm/leetcode/tree/master/0374-guess-number-higher-or-lower) |
 | [0704-binary-search](https://github.com/srinivas12-lgtm/leetcode/tree/master/0704-binary-search) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/srinivas12-lgtm/leetcode/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/srinivas12-lgtm/leetcode/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
@@ -137,4 +138,8 @@
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/srinivas12-lgtm/leetcode/tree/master/0069-sqrtx) |
+## Interactive
+|  |
+| ------- |
+| [0374-guess-number-higher-or-lower](https://github.com/srinivas12-lgtm/leetcode/tree/master/0374-guess-number-higher-or-lower) |
 <!---LeetCode Topics End-->
