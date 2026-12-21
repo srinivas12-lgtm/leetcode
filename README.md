@@ -62,6 +62,7 @@
 | ------- |
 | [0069-sqrtx](https://github.com/srinivas12-lgtm/leetcode/tree/master/0069-sqrtx) |
 | [0268-missing-number](https://github.com/srinivas12-lgtm/leetcode/tree/master/0268-missing-number) |
+| [0367-valid-perfect-square](https://github.com/srinivas12-lgtm/leetcode/tree/master/0367-valid-perfect-square) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/srinivas12-lgtm/leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1512-number-of-good-pairs](https://github.com/srinivas12-lgtm/leetcode/tree/master/1512-number-of-good-pairs) |
 ## Counting
@@ -131,6 +132,7 @@
 | [0069-sqrtx](https://github.com/srinivas12-lgtm/leetcode/tree/master/0069-sqrtx) |
 | [0268-missing-number](https://github.com/srinivas12-lgtm/leetcode/tree/master/0268-missing-number) |
 | [0278-first-bad-version](https://github.com/srinivas12-lgtm/leetcode/tree/master/0278-first-bad-version) |
+| [0367-valid-perfect-square](https://github.com/srinivas12-lgtm/leetcode/tree/master/0367-valid-perfect-square) |
 | [0374-guess-number-higher-or-lower](https://github.com/srinivas12-lgtm/leetcode/tree/master/0374-guess-number-higher-or-lower) |
 | [0704-binary-search](https://github.com/srinivas12-lgtm/leetcode/tree/master/0704-binary-search) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/srinivas12-lgtm/leetcode/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
