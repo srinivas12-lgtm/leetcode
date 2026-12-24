@@ -9,6 +9,7 @@
 | [0217-contains-duplicate](https://github.com/srinivas12-lgtm/leetcode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/srinivas12-lgtm/leetcode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/srinivas12-lgtm/leetcode/tree/master/0283-move-zeroes) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/srinivas12-lgtm/leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0485-max-consecutive-ones](https://github.com/srinivas12-lgtm/leetcode/tree/master/0485-max-consecutive-ones) |
 | [0704-binary-search](https://github.com/srinivas12-lgtm/leetcode/tree/master/0704-binary-search) |
 | [0832-flipping-an-image](https://github.com/srinivas12-lgtm/leetcode/tree/master/0832-flipping-an-image) |
@@ -27,6 +28,7 @@
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/srinivas12-lgtm/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0283-move-zeroes](https://github.com/srinivas12-lgtm/leetcode/tree/master/0283-move-zeroes) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/srinivas12-lgtm/leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0832-flipping-an-image](https://github.com/srinivas12-lgtm/leetcode/tree/master/0832-flipping-an-image) |
 ## Bit Manipulation
 |  |
@@ -55,6 +57,7 @@
 | ------- |
 | [0217-contains-duplicate](https://github.com/srinivas12-lgtm/leetcode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/srinivas12-lgtm/leetcode/tree/master/0268-missing-number) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/srinivas12-lgtm/leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/srinivas12-lgtm/leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1512-number-of-good-pairs](https://github.com/srinivas12-lgtm/leetcode/tree/master/1512-number-of-good-pairs) |
 ## Math
@@ -76,6 +79,7 @@
 | ------- |
 | [0217-contains-duplicate](https://github.com/srinivas12-lgtm/leetcode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/srinivas12-lgtm/leetcode/tree/master/0268-missing-number) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/srinivas12-lgtm/leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/srinivas12-lgtm/leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Counting Sort
 |  |
@@ -133,6 +137,7 @@
 | [0069-sqrtx](https://github.com/srinivas12-lgtm/leetcode/tree/master/0069-sqrtx) |
 | [0268-missing-number](https://github.com/srinivas12-lgtm/leetcode/tree/master/0268-missing-number) |
 | [0278-first-bad-version](https://github.com/srinivas12-lgtm/leetcode/tree/master/0278-first-bad-version) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/srinivas12-lgtm/leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0367-valid-perfect-square](https://github.com/srinivas12-lgtm/leetcode/tree/master/0367-valid-perfect-square) |
 | [0374-guess-number-higher-or-lower](https://github.com/srinivas12-lgtm/leetcode/tree/master/0374-guess-number-higher-or-lower) |
 | [0441-arranging-coins](https://github.com/srinivas12-lgtm/leetcode/tree/master/0441-arranging-coins) |
