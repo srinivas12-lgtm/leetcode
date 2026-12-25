@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/srinivas12-lgtm/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0048-rotate-image](https://github.com/srinivas12-lgtm/leetcode/tree/master/0048-rotate-image) |
 | [0136-single-number](https://github.com/srinivas12-lgtm/leetcode/tree/master/0136-single-number) |
 | [0217-contains-duplicate](https://github.com/srinivas12-lgtm/leetcode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/srinivas12-lgtm/leetcode/tree/master/0268-missing-number) |
@@ -39,6 +40,7 @@
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/srinivas12-lgtm/leetcode/tree/master/0048-rotate-image) |
 | [0832-flipping-an-image](https://github.com/srinivas12-lgtm/leetcode/tree/master/0832-flipping-an-image) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/srinivas12-lgtm/leetcode/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1672-richest-customer-wealth](https://github.com/srinivas12-lgtm/leetcode/tree/master/1672-richest-customer-wealth) |
@@ -63,6 +65,7 @@
 ## Math
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/srinivas12-lgtm/leetcode/tree/master/0048-rotate-image) |
 | [0069-sqrtx](https://github.com/srinivas12-lgtm/leetcode/tree/master/0069-sqrtx) |
 | [0268-missing-number](https://github.com/srinivas12-lgtm/leetcode/tree/master/0268-missing-number) |
 | [0367-valid-perfect-square](https://github.com/srinivas12-lgtm/leetcode/tree/master/0367-valid-perfect-square) |
