@@ -9,6 +9,7 @@
 | [0048-rotate-image](https://github.com/srinivas12-lgtm/leetcode/tree/master/0048-rotate-image) |
 | [0136-single-number](https://github.com/srinivas12-lgtm/leetcode/tree/master/0136-single-number) |
 | [0189-rotate-array](https://github.com/srinivas12-lgtm/leetcode/tree/master/0189-rotate-array) |
+| [0198-house-robber](https://github.com/srinivas12-lgtm/leetcode/tree/master/0198-house-robber) |
 | [0217-contains-duplicate](https://github.com/srinivas12-lgtm/leetcode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/srinivas12-lgtm/leetcode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/srinivas12-lgtm/leetcode/tree/master/0283-move-zeroes) |
@@ -170,4 +171,8 @@
 |  |
 | ------- |
 | [2390-removing-stars-from-a-string](https://github.com/srinivas12-lgtm/leetcode/tree/master/2390-removing-stars-from-a-string) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0198-house-robber](https://github.com/srinivas12-lgtm/leetcode/tree/master/0198-house-robber) |
 <!---LeetCode Topics End-->
