@@ -52,6 +52,7 @@
 | [0832-flipping-an-image](https://github.com/srinivas12-lgtm/leetcode/tree/master/0832-flipping-an-image) |
 | [1920-build-array-from-permutation](https://github.com/srinivas12-lgtm/leetcode/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/srinivas12-lgtm/leetcode/tree/master/1929-concatenation-of-array) |
+| [2390-removing-stars-from-a-string](https://github.com/srinivas12-lgtm/leetcode/tree/master/2390-removing-stars-from-a-string) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -159,4 +160,12 @@
 | ------- |
 | [0278-first-bad-version](https://github.com/srinivas12-lgtm/leetcode/tree/master/0278-first-bad-version) |
 | [0374-guess-number-higher-or-lower](https://github.com/srinivas12-lgtm/leetcode/tree/master/0374-guess-number-higher-or-lower) |
+## String
+|  |
+| ------- |
+| [2390-removing-stars-from-a-string](https://github.com/srinivas12-lgtm/leetcode/tree/master/2390-removing-stars-from-a-string) |
+## Stack
+|  |
+| ------- |
+| [2390-removing-stars-from-a-string](https://github.com/srinivas12-lgtm/leetcode/tree/master/2390-removing-stars-from-a-string) |
 <!---LeetCode Topics End-->
