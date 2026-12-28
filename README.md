@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/srinivas12-lgtm/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/srinivas12-lgtm/leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0048-rotate-image](https://github.com/srinivas12-lgtm/leetcode/tree/master/0048-rotate-image) |
 | [0136-single-number](https://github.com/srinivas12-lgtm/leetcode/tree/master/0136-single-number) |
 | [0189-rotate-array](https://github.com/srinivas12-lgtm/leetcode/tree/master/0189-rotate-array) |
@@ -141,6 +142,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/srinivas12-lgtm/leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0069-sqrtx](https://github.com/srinivas12-lgtm/leetcode/tree/master/0069-sqrtx) |
 | [0268-missing-number](https://github.com/srinivas12-lgtm/leetcode/tree/master/0268-missing-number) |
 | [0278-first-bad-version](https://github.com/srinivas12-lgtm/leetcode/tree/master/0278-first-bad-version) |
