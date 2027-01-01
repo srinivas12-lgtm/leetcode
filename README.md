@@ -17,6 +17,7 @@
 | [0485-max-consecutive-ones](https://github.com/srinivas12-lgtm/leetcode/tree/master/0485-max-consecutive-ones) |
 | [0704-binary-search](https://github.com/srinivas12-lgtm/leetcode/tree/master/0704-binary-search) |
 | [0832-flipping-an-image](https://github.com/srinivas12-lgtm/leetcode/tree/master/0832-flipping-an-image) |
+| [0922-sort-array-by-parity-ii](https://github.com/srinivas12-lgtm/leetcode/tree/master/0922-sort-array-by-parity-ii) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/srinivas12-lgtm/leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/srinivas12-lgtm/leetcode/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/srinivas12-lgtm/leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
@@ -35,6 +36,7 @@
 | [0283-move-zeroes](https://github.com/srinivas12-lgtm/leetcode/tree/master/0283-move-zeroes) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/srinivas12-lgtm/leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0832-flipping-an-image](https://github.com/srinivas12-lgtm/leetcode/tree/master/0832-flipping-an-image) |
+| [0922-sort-array-by-parity-ii](https://github.com/srinivas12-lgtm/leetcode/tree/master/0922-sort-array-by-parity-ii) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -89,6 +91,7 @@
 | [0217-contains-duplicate](https://github.com/srinivas12-lgtm/leetcode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/srinivas12-lgtm/leetcode/tree/master/0268-missing-number) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/srinivas12-lgtm/leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0922-sort-array-by-parity-ii](https://github.com/srinivas12-lgtm/leetcode/tree/master/0922-sort-array-by-parity-ii) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/srinivas12-lgtm/leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Counting Sort
 |  |
