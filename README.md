@@ -27,6 +27,7 @@
 | [1672-richest-customer-wealth](https://github.com/srinivas12-lgtm/leetcode/tree/master/1672-richest-customer-wealth) |
 | [1920-build-array-from-permutation](https://github.com/srinivas12-lgtm/leetcode/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/srinivas12-lgtm/leetcode/tree/master/1929-concatenation-of-array) |
+| [2149-rearrange-array-elements-by-sign](https://github.com/srinivas12-lgtm/leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/srinivas12-lgtm/leetcode/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
 ## Two Pointers
 |  |
@@ -37,6 +38,7 @@
 | [0350-intersection-of-two-arrays-ii](https://github.com/srinivas12-lgtm/leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0832-flipping-an-image](https://github.com/srinivas12-lgtm/leetcode/tree/master/0832-flipping-an-image) |
 | [0922-sort-array-by-parity-ii](https://github.com/srinivas12-lgtm/leetcode/tree/master/0922-sort-array-by-parity-ii) |
+| [2149-rearrange-array-elements-by-sign](https://github.com/srinivas12-lgtm/leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -56,6 +58,7 @@
 | [0832-flipping-an-image](https://github.com/srinivas12-lgtm/leetcode/tree/master/0832-flipping-an-image) |
 | [1920-build-array-from-permutation](https://github.com/srinivas12-lgtm/leetcode/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/srinivas12-lgtm/leetcode/tree/master/1929-concatenation-of-array) |
+| [2149-rearrange-array-elements-by-sign](https://github.com/srinivas12-lgtm/leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2390-removing-stars-from-a-string](https://github.com/srinivas12-lgtm/leetcode/tree/master/2390-removing-stars-from-a-string) |
 ## Prefix Sum
 |  |
