@@ -4,6 +4,7 @@
 ## Array
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/srinivas12-lgtm/leetcode/tree/master/0011-container-with-most-water) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/srinivas12-lgtm/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/srinivas12-lgtm/leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0048-rotate-image](https://github.com/srinivas12-lgtm/leetcode/tree/master/0048-rotate-image) |
@@ -32,6 +33,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/srinivas12-lgtm/leetcode/tree/master/0011-container-with-most-water) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/srinivas12-lgtm/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0189-rotate-array](https://github.com/srinivas12-lgtm/leetcode/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/srinivas12-lgtm/leetcode/tree/master/0283-move-zeroes) |
@@ -181,4 +183,8 @@
 |  |
 | ------- |
 | [0198-house-robber](https://github.com/srinivas12-lgtm/leetcode/tree/master/0198-house-robber) |
+## Greedy
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/srinivas12-lgtm/leetcode/tree/master/0011-container-with-most-water) |
 <!---LeetCode Topics End-->
